@@ -1,0 +1,44 @@
+`<p style="12pt 0in;text-align: justify;"><span style="font-size: 12pt;">If you have arrived in Australia under a visa, such as a <strong>Skilled Visa Australia, </strong>a<strong> </strong>student visa, or a partner visa. Then you get the news of what you had feared to hear; you hear about visa cancellation. What does that imply? Why is it so? What can you make it? Here is how we can simplify it in non-stressful words.</span></p>
+<p style="12pt 0in;text-align: justify;"><span style="font-size: 12pt;"></span></p>
+<h2 style="12pt 0in;text-align: justify;"><a></a><span>What Is Visa Cancellation?</span></h2>
+<p style="12pt 0in;text-align: justify;"><span style="font-size: 12pt;">Cancellation of a visa simply implies that the Australian government has just decided that it wants your visa terminated before its expiry date. This may even deny you the right to reside in Australia, and in certain situations, you may be forced to leave Australia very soon.</span></p>
+<p style="12pt 0in;text-align: justify;"><span style="font-size: 12pt;"></span></p>
+<h2 style="12pt 0in;text-align: justify;"><a></a><span>Common Reasons for Visa Cancellation</span></h2>
+<p style="12pt 0in;text-align: justify;"><span style="font-size: 12pt;">The number of reasons why your visa may be cancelled is really numerous. The following are the suspects de jour:</span></p>
+<p style="12pt 0in;text-align: justify;"><span style="font-size: 12pt;"></span></p>
+<p style="12pt 0in;text-align: justify;"><strong><span style="font-size: 12pt;">Breaking of visa conditions: </span></strong><span style="font-size: 12pt;">Possibly you worked more than the visa regulations allow, or you have failed to attend your course if you are a student.</span></p>
+<p style="12pt 0in;text-align: justify;"><span style="font-size: 12pt;"></span></p>
+<p style="12pt 0in;text-align: justify;"><strong><span style="font-size: 12pt;">Character Issues:</span></strong><span style="font-size: 12pt;"> Any problems with the law (including charges that appear minor, like driving under the influence) might lead to visa problems.</span></p>
+<p style="12pt 0in;text-align: justify;"><span style="font-size: 12pt;"></span></p>
+<p style="12pt 0in;text-align: justify;"><strong><span style="font-size: 12pt;">Wrong or fake information:</span></strong><span style="font-size: 12pt;"> Have you provided counterfeit information when you were applying? That is a huge red flag.</span></p>
+<p style="12pt 0in;text-align: justify;"><span style="font-size: 12pt;"></span></p>
+<p style="12pt 0in;text-align: justify;"><span style="font-size: 12pt;">Failing a health or character test later down the line.</span></p>
+<p style="12pt 0in;text-align: justify;"><span style="font-size: 12pt;"></span></p>
+<p style="12pt 0in;text-align: justify;"><span style="font-size: 12pt;">You no longer fulfill the visa requirements, e.g., you have a Skilled Visa Australia and have lost the job that sponsored you.</span></p>
+<p style="12pt 0in;text-align: justify;"><span style="font-size: 12pt;"></span></p>
+<p><a href="https://jpcdn.it/img/ece100f71a0231ae0b2c8596249151ac.jpg"><img src="https://jpcdn.it/img/small/ece100f71a0231ae0b2c8596249151ac.jpg" border="0" alt="untitled.jpg" width="550" height="289" style="display: block; margin-left: auto; margin-right: auto;"></a></p>
+<p style="12pt 0in;text-align: justify;"><span style="font-size: 12pt;"></span></p>
+<h2 style="12pt 0in;text-align: justify;"><a></a><span>Consequences of Visa Cancellation.</span></h2>
+<p style="12pt 0in;text-align: justify;"><span style="font-size: 12pt;">Cancellation of your visa is a grave issue. It may bring about:</span></p>
+<p style="12pt 0in;text-align: justify;"><span style="font-size: 12pt;"></span></p>
+<p style="-0.25in;12pt 0in 0.0001pt 0.5in;text-align: justify;"><span style="font-size: 12pt; 115%;color: #0e101a;"><span>●<span style="font: 7pt 'Times New Roman';">&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><span style="font-size: 12pt; 115%;color: #0e101a;">The request to leave the country.</span></p>
+<p style="0.5in;-0.25in;text-align: justify;"><span style="font-size: 12pt; 115%;color: #0e101a;"><span>●<span style="font: 7pt 'Times New Roman';">&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><span style="font-size: 12pt; 115%;color: #0e101a;">Exclusion of reentry to Australia during a given time duration (typically 3 years).</span></p>
+<p style="0.5in;-0.25in;text-align: justify;"><span style="font-size: 12pt; 115%;color: #0e101a;"><span>●<span style="font: 7pt 'Times New Roman';">&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><span style="font-size: 12pt; 115%;color: #0e101a;">The inability to apply for future visas not only in Australia, but also in other states at times.</span></p>
+<p style="-0.25in;0in 0in 12pt 0.5in;text-align: justify;"><span style="font-size: 12pt; 115%;color: #0e101a;"><span>●<span style="font: 7pt 'Times New Roman';">&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><span style="font-size: 12pt; 115%;color: #0e101a;">Stress, confusion, and expensive legal fees.</span></p>
+<p style="-0.25in;0in 0in 12pt 0.5in;text-align: justify;"><span style="font-size: 12pt; 115%;color: #0e101a;"></span></p>
+<h2 style="12pt 0in;text-align: justify;"><a></a><span>What About Visa Refusal?</span></h2>
+<p style="12pt 0in;text-align: justify;"><strong><span style="font-size: 12pt;">Visa refusal </span></strong><span style="font-size: 12pt;">is a bit different; that&rsquo;s when your visa application is denied before it&rsquo;s even granted. But just like visa cancellation, it&rsquo;s stressful and needs proper attention.</span></p>
+<p style="12pt 0in;text-align: justify;"><span style="font-size: 12pt;"></span></p>
+<h2 style="12pt 0in;text-align: justify;"><a></a><span>Can You Fight a Visa Cancellation?</span></h2>
+<p style="12pt 0in;text-align: justify;"><span style="font-size: 12pt;">Yes, in many cases, you can appeal a <a href="https://australiabound.net.au/our-services/immigration-appeal/"><strong>visa cancellation</strong></a>. The Administrative Appeals Tribunal (AAT) lets you challenge the decision, but you need to act fast. There are strict time limits, sometimes as short as 7 days! This is where immigration legal advice becomes super important. Don&rsquo;t try to handle it all alone. Get help from a licensed<strong> immigration assistance Australia </strong>expert or migration lawyer.</span></p>
+<p style="12pt 0in;text-align: justify;"><span style="font-size: 12pt;"></span></p>
+<p><a href="https://jpcdn.it/img/fe0e6a35e6c74dd830c8c54933c8cad8.jpg"><img src="https://jpcdn.it/img/small/fe0e6a35e6c74dd830c8c54933c8cad8.jpg" border="0" alt="20.jpg" width="500" height="333" style="display: block; margin-left: auto; margin-right: auto;"></a></p>
+<p style="12pt 0in;text-align: justify;"><span style="font-size: 12pt;"></span></p>
+<h2 style="12pt 0in;text-align: justify;"><a></a><span>Online Consultation Services&mdash;A Lifesaver!</span></h2>
+<p style="12pt 0in;text-align: justify;"><span style="font-size: 12pt;">Uncertain of where to begin? Schedule a consultation with a lawyer or migration agent online. It&rsquo;s quick, easy, and accessible from any location. Help is only a call away, regardless of where you are in Sydney, Perth, or abroad.</span></p>
+<p style="12pt 0in;text-align: justify;"><span style="font-size: 12pt;"></span></p>
+<h2 style="12pt 0in;text-align: justify;"><a></a><span>Skilled Visa Holders, Take Note!</span></h2>
+<p style="12pt 0in;text-align: justify;"><span style="font-size: 12pt;">Maintaining your employment and adhering to visa requirements are essential if you have a skilled visa for Australia. Problems may arise from losing your job or from not meeting skill requirements. Maintain all documentation current, and consult a migration agent on a regular basis. Additionally, keep in mind that the<strong> <a href="https://australiabound.net.au/our-services/skills-assessment/">online skills assessment</a> or migration skills assessment </strong>is frequently a crucial component of demonstrating your suitability for your position if you intend to apply or renew.</span></p>
+<p style="12pt 0in;text-align: justify;"><span style="font-size: 12pt;"></span></p>
+<h2 style="12pt 0in;text-align: justify;"><a></a><span>Final Thoughts</span></h2>
+<p style="12pt 0in;text-align: justify;"><span style="font-size: 12pt;">Dealing with visa issues can be frightening, but you&rsquo;re not alone. Whether it&rsquo;s visa cancellation, visa refusal, or you&rsquo;re just trying to figure out your next steps, there&rsquo;s help out there. Consult with experts providing immigration assistance throughout Australia, use <strong>online consultation services</strong>, and obtain appropriate <strong>immigration legal advice</strong>. When given at the right moment, the right advice can make all the difference.</span></p>`
